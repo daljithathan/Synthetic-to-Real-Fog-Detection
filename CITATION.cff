@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this research artifact, please cite the associated manuscript when published."
+title: "Synthetic-to-Real-Fog-Detection"
+authors:
+  - family-names: Singh
+    given-names: Daljit
+    orcid: "https://orcid.org/0000-0003-0611-049X"
+  - family-names: Chauhan
+    given-names: Ajay Pal Singh
+  - family-names: Singla
+    given-names: Alka
+repository-code: "https://github.com/daljithathan/Synthetic-to-Real-Fog-Detection"
+type: software

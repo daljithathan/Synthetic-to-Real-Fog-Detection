@@ -1,0 +1,14 @@
+path: /home/daljit/FA_Teather/datasets/Cityscapes
+train: images/Normal_train
+train_t: images/Foggy_train
+val: images/Foggy_val
+names:
+  0: __background__
+  1: bus
+  2: bicycle
+  3: car
+  4: motorcycle
+  5: person
+  6: rider
+  7: train
+  8: truck
